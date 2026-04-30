@@ -1,0 +1,30 @@
+.footer{
+    margin-top: auto;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1.3em;
+   
+
+}
+.p {
+    font-size: 1.2em;
+    margin: 0;
+}
+
+.sello {
+    font-size: 0.9em;
+    margin: 0;
+    color: #aaa;
+}
+
+.icon {
+    display: flex;
+    font-size: 2em;
+    gap: 25px;
+}
+
+.icon:hover {
+    color: white;
+}
+

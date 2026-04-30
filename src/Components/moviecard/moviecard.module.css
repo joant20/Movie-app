@@ -1,0 +1,46 @@
+.moviecard {
+    display: grid;
+    gap: 20px;
+    align-items: center;
+    background-color: #ebe8e8;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 16px;
+    margin: 16px;
+    width: 200px;
+}
+
+.moviecard:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transform: translateY(-4px);
+    transition: all 0.3s ease;
+}
+
+.img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+
+}
+
+
+.title {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 12px 0 8px 0;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+.year {
+    font-size: 18px;
+    text-align: center;
+    color: #666;
+    margin-bottom: 8px;
+}
+.type {
+    font-size: 16px;
+    color: #3d3d3d;
+    text-align: center;
+    
+}
+

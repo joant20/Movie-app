@@ -1,0 +1,16 @@
+.logo {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    margin-right: 1rem;
+    background: transparent;
+    mix-blend-mode: lighten;
+}
+
+.Img {
+    width: 95%;
+    border-radius: 5em;
+    height: 50px;
+    object-fit: cover;
+    
+}
